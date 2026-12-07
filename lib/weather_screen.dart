@@ -66,7 +66,7 @@ class _WeatherScreenState extends State<WeatherScreen> {
         backgroundColor: const Color(0xfff3f7fb),
         foregroundColor: const Color(0xff173751),
         title: const Text(
-          'Лаб 7 — Weather App',
+          'Weather App',
           style: TextStyle(fontWeight: FontWeight.w600),
         ),
         actions: [
